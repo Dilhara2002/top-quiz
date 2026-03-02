@@ -2,5 +2,13 @@
 
 body {
   margin: 0;
-  background-color: #020617;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden; /* දෙපැත්තට scroll වීම වැළැක්වීමට */
+}
+
+/* සිනිඳු scroll වීමක් ලබා දීමට */
+html {
+  scroll-behavior: smooth;
 }
